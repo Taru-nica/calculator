@@ -1,10 +1,12 @@
 # Ex.No:06 JavaScript Calculator
-## Date:
-## AIM
+## Date:03/12/2026
+## Ref No:26017865
+
+## AIM:
 
 To design and develop a simple calculator using HTML, CSS, and JavaScript to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
 
-## ALGORITHM
+## ALGORITHM:
 
 1. Create an HTML page to design the calculator interface.
 2. Create a display field to show the numbers and calculation results.
@@ -17,17 +19,64 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 9. Provide a clear button to reset the calculator.
 10. Test the calculator with different arithmetic operations.
 
-## PROGRAM
+## PROGRAM:
+```
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+  <header class="student-info">
+    <h1><p>Name: Tarunica M</p></h1>
+    <h2><p>Register Number: 26017865</p></h2>
+  </header>
 
+  <main class="calculator">
+    <input id="display" value="0" readonly>
 
-## OUTPUT
+    <div class="buttons">
+      <button data-action="clear" class="clear">C</button>
+      <button data-value="(">(</button>
+      <button data-value=")">)</button>
+      <button data-value="/" class="operator">÷</button>
 
+      <button data-value="7">7</button>
+      <button data-value="8">8</button>
+      <button data-value="9">9</button>
+      <button data-value="*" class="operator">×</button>
 
-## RESULT
+      <button data-value="4">4</button>
+      <button data-value="5">5</button>
+      <button data-value="6">6</button>
+      <button data-value="-" class="operator">−</button>
+
+      <button data-value="1">1</button>
+      <button data-value="2">2</button>
+      <button data-value="3">3</button>
+      <button data-value="+" class="operator">+</button>
+
+      <button data-value="0">0</button>
+      <button data-value=".">.</button>
+      <button data-action="delete">⌫</button>
+      <button data-action="equals" class="equals">=</button>
+    </div>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
+
+```
+## OUTPUT:
+![alt text](<Screenshot 2026-12-04 000122.png>)
+![alt text](<Screenshot 2026-12-04 000138.png>)
+
+## RESULT:
 
 Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
 
-## RESULT
 
-Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
